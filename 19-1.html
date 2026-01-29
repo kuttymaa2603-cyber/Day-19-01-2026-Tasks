@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+  <style> 
+  .dashboard { 
+  display: flex; 
+  gap: 20px; 
+  } 
+  .card 
+  {
+   padding: 20px;
+    background: lightgray; 
+    text-align: center; 
+    }
+    .highlight { 
+    background: yellow; 
+    }
+    /* ✅ Button Component */ .btn { padding: 8px 12px; margin: 5px; border: none; cursor: pointer; background: #007bff; color: white; border-radius: 4px; } /* ✅ Card Component */ .card { border: 1px solid #333; padding: 15px; margin: 10px; border-radius: 5px; background: #f9f9f9; width: 200px; }
+    /* ✅ Modal Component */ .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); justify-content: center; align-items: center; } .modal-content { background: white; padding: 20px; border-radius: 5px; }
+
+     </style>
+</head>
+<body>
+    <h1>Day (19-01-2026) Tasks  (1-50)</h1>
+    <h1> 1.</h1>
+  <h2>User Registration</h2>
+  <form id="registerForm">
+    <label>Username:</label><br>
+    <input type="text" id="username" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email" required><br><br>
+
+    <label>Password:</label><br>
+    <input type="password" id="password" required><br><br>
+
+    <label>Confirm Password:</label><br>
+    <input type="password" id="confirmPassword" required><br><br>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p id="error" style="color:red;"></p>
+  <h1>2.</h1>
+  <h2>Login</h2>
+   <form id="loginForm"> 
+    <label>Username:</label><br> 
+    <input type="text" id="username" required><br><br>
+     <label>Password:</label><br> 
+     <input type="password" id="password" required><br><br> 
+     <button type="submit">Login</button> </form> 
+     <p id="message" style="color:red;"></p>
+<h1>3.</h1>
+<h2>Employee Registration</h2> 
+<form id="employeeForm"> 
+    <label>Name:</label><br>
+     <input type="text" id="name" required><br><br> 
+     <label>Position:</label><br> 
+     <input type="text" id="position" required><br><br> 
+     <label>Email:</label><br> 
+     <input type="email" id="email" required><br><br>
+      <button type="submit">Add Employee</button>
+     </form> 
+     <h3>Employee List</h3> 
+     <ul id="employeeList"></ul>
+     <h1>4.</h1>
+    <h2>Student Management</h2>
+     <!-- Student Form --> 
+      <form id="studentForm"> 
+        <label>Name:</label><br>
+         <input type="text" id="name" required><br><br>
+          <label>Age:</label><br>
+           <input type="number" id="age" required><br><br>
+            <label>Grade:</label><br> 
+            <input type="text" id="grade" required><br><br> 
+            <button type="submit">Add Student</button> </form> 
+            <!-- Student List --> <h3>Student List</h3> 
+             <ul id="studentList"></ul>
+    <h1>5.</h1>
+    <h2>Form Validation</h2>
+     <form id="myForm"> 
+        <label>Username:</label><br> 
+        <input type="text" id="username" required><br><br>
+         <label>Email:</label><br> 
+         <input type="email" id="email" required><br><br> 
+         <label>Password:</label><br> 
+         <input type="password" id="password" required><br><br> 
+         <button type="submit">Submit</button> </form>
+          <p id="error" style="color:red;"></p>
+  <h1>6.</h1>
+  <h2>Dashboard</h2>
+   <div class="dashboard"> 
+    <div class="card">
+         <h3>Users</h3> 
+         <p>120</p> </div>
+          <div class="card">
+             <h3>Sales</h3>
+              <p>75</p> </div> 
+              <div class="card">
+                 <h3>Revenue</h3> 
+                 <p>$5000</p> </div>
+                  <div class="card">
+                     <h3>Orders</h3>
+                      <p>45</p> 
+                    </div> 
+                </div>
+<h1>7.</h1>
+<h2>Employee Search</h2> <!-- Search box --> <input type="text" id="searchBox" placeholder="Search employee name..."> <!-- Employee list --> <ul id="employeeList"> <li>Gayu</li> <li>Arun</li> <li>Kavya</li> <li>Ravi</li> <li>Priya</li> <li>Manoj</li> </ul>
+<h1>8.</h1>
+<h2>Theme Toggle App</h2> <button id="toggleBtn">Toggle Theme</button>
+<h1>9.</h1>
+<h2>Pagination Example</h2> <ul id="list"></ul> <button id="prevBtn">Previous</button> <button id="nextBtn">Next</button>
+<h1>10.</h1>
+<h2>Profile App</h2> <form id="profileForm"> <label>Name:</label><br> <input type="text" id="name"><br><br> <label>Email:</label><br> <input type="email" id="email"><br><br> <button type="submit">Save</button> </form> <h3>Saved Profile</h3> <p id="savedProfile"></p>
+<h1>11.</h1>
+<h2>Task Management</h2> <!-- Task Form --> <input type="text" id="taskInput" placeholder="Enter task"> <select id="statusInput"> <option value="Pending">Pending</option> <option value="Completed">Completed</option> </select> <button id="addBtn">Add Task</button> <!-- Filter --> <h3>Filter Tasks</h3> <select id="filter"> <option value="All">All</option> <option value="Pending">Pending</option> <option value="Completed">Completed</option> </select> <!-- Task List --> <ul id="taskList"></ul>
+<h1>12.</h1>
+<h2>Notes App (Auto-Save)</h2> <textarea id="notes" rows="10" cols="40" placeholder="Type your notes here..."></textarea>
+<h1>13.</h1>
+<h2>Dynamic Table (Sort & Filter)</h2> <!-- Filter --> <input type="text" id="filterInput" placeholder="Filter by name..."> <!-- Table --> <table border="1" id="employeeTable"> <thead> <tr> <th onclick="sortTable(0)">Name</th> <th onclick="sortTable(1)">Age</th> </tr> </thead> <tbody> <tr><td>Gayu</td><td>25</td></tr> <tr><td>Arun</td><td>30</td></tr> <tr><td>Kavya</td><td>22</td></tr> <tr><td>Ravi</td><td>28</td></tr> </tbody> </table>
+<h1>14.</h1>
+<h2>Reusable Modal Component</h2> <button onclick="openModal('Hello from Modal!')">Open Modal</button> <div id="myModal" class="modal"> <div class="modal-content"> <p id="modalText"></p> <button onclick="closeModal()">Close</button> </div> </div>
+<h1>15.</h1>
+<h2>Multi-Step Form</h2> <div id="progress">Step 1 of 3</div> <!-- Step 1 --> <div class="step active" id="step1"> <label>Name:</label><br> <input type="text" id="name"><br><br> <button onclick="nextStep()">Next</button> </div> <!-- Step 2 --> <div class="step" id="step2"> <label>Email:</label><br> <input type="email" id="email"><br><br> <button onclick="prevStep()">Back</button> <button onclick="nextStep()">Next</button> </div>
+<!-- Step 3 --> <div class="step" id="step3"> <label>Age:</label><br> <input type="number" id="age"><br><br> <button onclick="prevStep()">Back</button> <button onclick="submitForm()">Submit</button> </div>
+ <h1>16.</h1>
+<h2>Search Suggestions App</h2> <input type="text" id="searchBox" placeholder="Type a name..."> <ul id="suggestions"></ul>
+<h1>17.</h1>
+<h2>Settings Dashboard</h2> <label> <input type="checkbox" id="darkMode"> Dark Mode </label><br> <label> <input type="checkbox" id="notifications"> Enable Notifications </label><br> <p id="status"></p>
+<h1>18.</h1>
+<h2>Form Draft Save & Restore</h2> <form id="myForm"> <label>Name:</label><br> <input type="text" id="name"><br><br> <label>Email:</label><br> <input type="email" id="email"><br><br> <button type="submit">Submit</button> </form>
+<h1>19.</h1>
+<h2>User Activity Logger</h2> <button id="testBtn">Click Me</button> <input type="text" id="testInput" placeholder="Type something..."> <h3>Activity Log</h3> <ul id="log"></ul>
+<h1>20.</h1>
+<h2>Notification Toast System</h2> <button onclick="showToast('Hello Gayu! This is a toast.')">Show Toast</button> <div id="toast"></div>
+<h1>21.</h1>
+<h2>CRUD App</h2> <!-- Input --> <input type="text" id="itemInput" placeholder="Enter item"> <button onclick="addItem()">Add</button> <!-- List --> <ul id="itemList"></ul>
+<h1>22.</h1>
+<h2>Dynamic Dropdown Dependency App</h2> <label>Country:</label> <select id="country"> <option value="">Select Country</option> <option value="India">India</option> <option value="USA">USA</option> </select> <label>City:</label> <select id="city"> <option value="">Select City</option> </select>
+<h1>23.</h1>
+<h2>Form with Conditional Validation</h2> <form id="myForm"> <label>Age:</label><br> <input type="number" id="age"><br><br> <label>Email (required if age < 18):</label><br> <input type="email" id="email"><br><br> <label>Phone (required if age >= 18):</label><br> <input type="text" id="phone"><br><br> <button type="submit">Submit</button> </form> <p id="message"></p>
+<h1>24.</h1>
+<h2>Table Row Edit & Update App</h2> <table border="1" id="myTable"> <tr> <th>Name</th> <th>Age</th> <th>Action</th> </tr> <tr> <td>Gayu</td> <td>25</td> <td><button onclick="editRow(this)">Edit</button></td> </tr> <tr> <td>Arun</td> <td>30</td> <td><button onclick="editRow(this)">Edit</button></td> </tr> </table>
+<h1>25.</h1>
+<h2>Prevent Duplicate Entry App</h2> <input type="text" id="itemInput" placeholder="Enter item"> <button onclick="addItem()">Add</button> App</h2> <input type="text" id="itemInput" placeholder="Enter item"> <button onclick="addItem()">Add</button> <ul id="itemList"></ul> <p id="message"></p>
+<h1>26.</h1>
+<h2>Live Search & Highlight App</h2> <input type="text" id="searchBox" placeholder="Type to search..."> <ul id="list"> <li>Apple</li> <li>Banana</li> <li>Orange</li> <li>Mango</li> <li>Pineapple</li> <li>Grapes</li> </ul>
+<h1>27.</h1>
+<h2>Tab Switching System</h2> <!-- Tab Buttons --> <button onclick="openTab('home')">Home</button> <button onclick="openTab('about')">About</button> <button onclick="openTab('contact')">Contact</button> <!-- Tab Content --> <div id="home" class="tabcontent active"> <h3>Home</h3> <p>Welcome to the Home tab.</p> </div> <div id="about" class="tabcontent"> <h3>About</h3> <p>This is the About tab.</p> </div> <div id="contact" class="tabcontent"> <h3>Contact</h3> <p>This is the Contact tab.</p> </div>
+<h1>28.</h1>
+<h2>Client-Side Data Store Manager App</h2> <input type="text" id="keyInput" placeholder="Enter key"> <input type="text" id="valueInput" placeholder="Enter value"> <button onclick="saveData()">Save</button> <button onclick="loadData()">Load</button> <button onclick="clearData()">Clear All</button> <h3>Stored Data</h3> <ul id="dataList"></ul>
+<h1>29.</h1>
+<h2>Dashboard Summary Generator</h2> <!-- Sample Data --> <p id="sales">Sales: 120</p> <p id="users">Users: 45</p> <p id="tasks">Tasks Completed: 30</p> <button onclick="generateSummary()">Generate Summary</button> <h3>Summary</h3> <p id="summary"></p>
+<h1>30.</h1>
+<h2>Reusable Form Component System</h2> <form id="myForm"></form> <button onclick="submitForm()">Submit</button>
+<h1>31.</h1>
+<h2>State Management Mini-App</h2> <p id="countDisplay">Count: 0</p> <button onclick="increment()">Increment</button> <button onclick="decrement()">Decrement</button> <button onclick="reset()">Reset</button>
+<h1>32.</h1>
+<h2>Role-Based UI Rendering App</h2> <label>Select Role:</label> <select id="roleSelect" onchange="renderUI()"> <option value="">--Choose Role--</option> <option value="admin">Admin</option> <option value="user">User</option> </select> <div id="uiArea"></div>
+<h1>33.</h1>
+<h2>Client-Side Router (Basic)</h2> <!-- Navigation --> <nav> <a href="#home">Home</a> | <a href="#about">About</a> | <a href="#contact">Contact</a> </nav> <!-- Views --> <div id="view"></div>
+<h1>34.</h1>
+<h2>Form Rules Engine App</h2> <form id="myForm"> <label>Age:</label><br> <input type="number" id="age"><br><br> <label>Email:</label><br> <input type="email" id="email"><br><br> <label>Phone:</label><br> <input type="text" id="phone"><br><br> <button type="submit">Submit</button> </form> <p id="message"></p>
+<h1>35.</h1>
+<h2>Dashboard Layout with Dynamic Widgets</h2> <input type="text" id="widgetName" placeholder="Enter widget name"> <button onclick="addWidget()">Add Widget</button> <button onclick="clearWidgets()">Clear All</button> <div class="dashboard" id="dashboard"></div>
+<h1>36.</h1>
+<h2>Offline-First Form App</h2> <form id="myForm"> <label>Name:</label><br> <input type="text" id="name"><br><br> <label>Email:</label><br> <input type="email" id="email"><br><br> <button type="submit">Save</button> </form> <p id="message"></p>
+<h1>37.</h1>
+<h2>Session Expiry Warning App</h2> <p id="status">Session Active</p> <p id="warning"></p>
+<h1>38.</h1>
+<h2>Dynamic Content Loader App</h2> <!-- Buttons to load content --> <button onclick="loadContent('home')">Home</button> <button onclick="loadContent('about')">About</button> <button onclick="loadContent('contact')">Contact</button> <!-- Content area --> <div id="contentArea"></div>
+<h1>39.</h1>
+<h2>Keyboard Accessibility App</h2> <!-- Accessible buttons --> <button id="btn1">Button 1</button> <button id="btn2">Button 2</button> <button id="btn3">Button 3</button> <p id="message"></p>
+<h1>40.</h1>
+<h2>Theme Customization Dashboard</h2> <div class="dashboard"> <button class="btn" onclick="setTheme('light')">Light Theme</button> <button class="btn" onclick="setTheme('dark')">Dark Theme</button> <button class="btn" onclick="setTheme('custom')">Custom Theme</button> </div>
+<h1>41</h1>
+<h2>Mini Admin Panel</h2> <input type="text" id="username" placeholder="Enter username"> <button onclick="addUser()">Add User</button> <button onclick="clearUsers()">Clear All</button> <h3>User List</h3> <div id="userList"></div>
+<h1>42.</h1>
+<h2>User Onboarding Flow</h2> <!-- Step 1 --> <div id="step1" class="step active"> <h3>Step 1: Welcome</h3> <p>Welcome to our app! Click Next to continue.</p> <button onclick="nextStep(2)">Next</button> </div> <!-- Step 2 --> <div id="step2" class="step"> <h3>Step 2: Enter Details</h3> <label>Name:</label> <input type="text" id="name"><br><br> <button onclick="nextStep(3)">Next</button> </div>
+<!-- Step 3 --> <div id="step3" class="step"> <h3>Step 3: Confirmation</h3> <p id="confirmText"></p> <button onclick="finish()">Finish</button> </div> <!-- Final Message --> <div id="final" class="step"> <h3>🎉 Onboarding Complete!</h3> <p>Thank you for joining us.</p> </div>
+ <h1>43.</h1>
+ <h2>Reporting Dashboard (Static Data)</h2> <!-- Summary Cards --> <div class="card">Sales: 120</div> <div class="card">Users: 45</div> <div class="card">Tasks Completed: 30</div> <!-- Table Report --> <table> <tr> <th>Month</th> <th>Sales</th> <th>Users</th> <th>Tasks</th> </tr> <tr> <td>January</td> <td>40</td> <td>15</td> <td>10</td> </tr>
+    <tr> <td>February</td> <td>50</td> <td>20</td> <td>12</td> </tr> <tr> <td>March</td> <td>30</td> <td>10</td> <td>8</td> </tr> </table>
+<h1>44.</h1>    
+<h2>Form-Based Workflow App</h2> <!-- Step 1 --> <div id="step1" class="step active"> <h3>Step 1: Personal Info</h3> <label>Name:</label> <input type="text" id="name"><br><br> <button onclick="nextStep(2)">Next</button> </div> <!-- Step 2 --> <div id="step2" class="step"> <h3>Step 2: Contact Info</h3> <label>Email:</label> <input type="email" id="email"><br><br> <button onclick="nextStep(3)">Next</button> </div>
+<!-- Step 3 --> <div id="step3" class="step"> <h3>Step 3: Review</h3> <p id="review"></p> <button onclick="finish()">Submit</button> </div> <!-- Final --> <div id="final" class="step"> <h3>✅ Workflow Complete!</h3> <p>Thank you for submitting your details.</p> </div>
+ <h1>45.</h1>
+ <h2>Dashboard Error Handling System</h2> <div class="dashboard" id="dashboard"></div>
+ <h1>46.</h1>
+ <h2>Search + Filter Dashboard</h2> <!-- Search box --> <input type="text" id="searchBox" placeholder="Search items..." onkeyup="filterItems()"> <!-- Dashboard list --> <ul id="itemList"> <li>Sales Report</li> <li>User Analytics</li> <li>Task Overview</li> <li>Notifications</li> <li>Revenue Chart</li> <li>System Logs</li> </ul>
+ <h1>47.</h1>
+ <h2>User Preferences Management App</h2> <!-- Theme Preference --> <label>Choose Theme:</label> <select id="theme"> <option value="light">Light</option> <option value="dark">Dark</option> </select><br><br> <!-- Language Preference --> <label>Choose Language:</label> <select id="language"> <option value="english">English</option> <option value="tamil">Tamil</option> </select><br><br> <button onclick="savePreferences()">Save Preferences</button> <p id="message"></p>
+ <h1>48.</h1>
+ <h2>UI Component Library Demo</h2> <!-- Buttons --> <button class="btn" onclick="showModal()">Open Modal</button> <button class="btn">Another Button</button> <!-- Cards --> <div class="card">Card Component Example</div> <div class="card">Another Card Example</div> <!-- Modal --> <div class="modal" id="myModal"> <div class="modal-content"> <p>This is a Modal Component!</p> <button class="btn" onclick="closeModal()">Close</button> </div> </div>
+ <h1>49.</h1>
+<h2>Performance-Optimized List App</h2> <div id="listContainer"></div>
+<h1>50.</h1>
+<h2>Company-Ready Frontend Mini-App</h2> <!-- ✅ User Form --> <form id="userForm"> <label>Name:</label><br> <input type="text" id="name"><br><br> <label>Email:</label><br> <input type="email" id="email"><br><br> <button type="submit">Save User</button> </form> <p id="message"></p> <!-- ✅ Dashboard --> <h3>Dashboard</h3> <div id="dashboard"></div>
